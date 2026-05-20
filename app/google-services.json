@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "480106553134",
+    "project_id": "frige-buduy",
+    "storage_bucket": "frige-buduy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480106553134:android:7613620527fd82af2f24bf",
+        "android_client_info": {
+          "package_name": "com.example.frige_budy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrWRx84fIFh_xFnJfaBRO0dFyjD2uhH7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
